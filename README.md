@@ -17,7 +17,7 @@ tags:
 pipeline_tag: text-generation
 ---
 
-> **NeuralAI (neuralaicompany.net)** — NeuralAI Inc. Model lineup: Nae 1 Flash, Nae 2 Vision, Nae 3 Pro, Nae 3 Lite, and Nae 3 Mini. Official site: https://www.neuralaicompany.net
+> **NeuralAI (www.neuralaicompany.net)** — NeuralAI Inc. Model lineup: Nae 1 Flash, Nae 2 Vision, Nae 3 Pro, Nae 3 Lite, and Nae 3 Mini. Official site: https://www.neuralaicompany.net
 
 <img src="https://huggingface.co/Subject-Emu-5259/NeuralAI-Nae1/resolve/main/neuralai-nae1-banner.png" alt="NeuralAI Nae1 banner" width="100%" />
 
@@ -58,10 +58,10 @@ through one OpenAI-compatible API and the NeuralAI Workspace desktop app:
 | **Nae 3 Pro** | 4B dev-agent model for writing, explaining, and fixing code | API on GPU hosting — Pro and Scale plans |
 | **Nae 3 Mini** | The smallest Nae 3 build (1.67 GB), for running on your own machine | Local only, in the Workspace model picker |
 
-**NeuralAI Workspace** is at version **1.0.84** (existing installs update
-in-app; the downloadable Mac installer is 1.0.81 and updates itself to
-1.0.84). The picker carries Nae 3 Lite in Cloud and Local, plus Nae 3 Mini
-Local.
+**NeuralAI Workspace** — the current version and the downloadable Mac
+installer are always at https://www.neuralaicompany.net (existing installs
+update in-app). The picker carries Nae 3 Lite in Cloud and Local, plus
+Nae 3 Mini Local.
 
 **Plans** (full catalogue: https://www.neuralaicompany.net/services/):
 

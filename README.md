@@ -58,9 +58,9 @@ through one OpenAI-compatible API and the NeuralAI Workspace desktop app:
 | **Nae 3 Pro** | 4B dev-agent model for writing, explaining, and fixing code | API on GPU hosting — Pro and Scale plans |
 | **Nae 3 Mini** | The smallest Nae 3 build (1.67 GB), for running on your own machine | Local only, in the Workspace model picker |
 
-**NeuralAI Workspace** is at version **1.0.83** (existing installs update
+**NeuralAI Workspace** is at version **1.0.84** (existing installs update
 in-app; the downloadable Mac installer is 1.0.81 and updates itself to
-1.0.83). The picker carries Nae 3 Lite in Cloud and Local, plus Nae 3 Mini
+1.0.84). The picker carries Nae 3 Lite in Cloud and Local, plus Nae 3 Mini
 Local.
 
 **Plans** (full catalogue: https://www.neuralaicompany.net/services/):

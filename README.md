@@ -17,6 +17,8 @@ tags:
 pipeline_tag: text-generation
 ---
 
+> **NeuralAI (neuralaicompany.net)** — NeuralAI Inc. Model lineup: Nae 1 Flash, Nae 2 Vision, Nae 3 Pro, Nae 3 Lite, and Nae 3 Mini. Official site: https://www.neuralaicompany.net
+
 <img src="https://huggingface.co/Subject-Emu-5259/NeuralAI-Nae1/resolve/main/neuralai-nae1-banner.png" alt="NeuralAI Nae1 banner" width="100%" />
 
 <h1 align="center">NeuralAI — Nae1</h1>

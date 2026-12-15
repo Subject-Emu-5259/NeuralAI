@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "NeuralAI — Nae 1 Flash (NEA1)"
+authors:
+  - family-names: "Harris"
+    given-names: "DeAndrew Preston"
+    affiliation: "NeuralAI"
+url: "https://www.neuralaicompany.net"
+repository-code: "https://github.com/Subject-Emu-5259/NeuralAI"
+license: Apache-2.0

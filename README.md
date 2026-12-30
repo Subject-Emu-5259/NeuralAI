@@ -17,11 +17,13 @@ tags:
 pipeline_tag: text-generation
 ---
 
-> **NeuralAI** — Independent AI lab. Models built in-house. Model lineup: Nae 1 Flash, Nae 2 Vision, Nae 3 Pro, Nae 3 Lite, and Nae 3 Mini. Official site: https://www.neuralaicompany.net · Compare the models: https://www.neuralaicompany.net/compare/
+> **NeuralAI — independent AI lab. Models built in-house: Nae Flash (100M, trained from scratch, open weights), Nae Vision, Nae Pro/Lite/Mini, Nano Vision/Search/Speech. neuralaicompany.net** · Compare the models: https://www.neuralaicompany.net/compare/
 
 <img src="https://huggingface.co/Subject-Emu-5259/NeuralAI-Nae1/resolve/main/neuralai-nae1-banner.png" alt="NeuralAI Nae1 banner" width="100%" />
 
-<h1 align="center">NeuralAI — Nae 1 Flash v20</h1>
+<h1 align="center">NeuralAI — Nae Flash</h1>
+
+<p align="center">Gen 1 · v20 Stable (formerly Nae 1 Flash v20)</p>
 
 <p align="center">
   <strong>Trained in-house by NeuralAI.</strong><br/>
@@ -30,9 +32,9 @@ pipeline_tag: text-generation
 
 ---
 
-## At a glance — Nae 1 Flash v20 (current release, serving since 2026-12-29)
+## At a glance — Nae Flash v20 (current release, serving since 2026-12-29)
 
-| Metric | Nae 1 Flash v20 |
+| Metric | Nae Flash v20 |
 | --- | --- |
 | **Identity and limits gate** | **16/16** — creator named exactly: "I was created by DeAndrew Harris." |
 | **Golden-80** | **72** — call score **77**, grounded answers **67** |
@@ -40,7 +42,7 @@ pipeline_tag: text-generation
 | **Fluency guardrail** | PPL **42.8637** (bar ≤50.67) |
 | **Weights** | `creator_news_v11_row_ac4.0_ap1.0_bf16/` (bf16; artifact path unchanged — creator-news v11 row ac4.0/ap1.0 is the experiment provenance, v20 is the release name, successor to SFT v19). SFT v19 below stays in this repo as the rollback; the repo root still holds v19 |
 
-Nae 1 Flash v20 is a merged preserve adapter plus a creator row delta
+Nae Flash v20 is a merged preserve adapter plus a creator row delta
 on the mixed-repair base checkpoint — it replaces the SFT v19 serving
 line; it is not a patch on v19 weights, and it is not the older SFT
 v11 release listed in the history table. (Experiment provenance:
@@ -65,37 +67,38 @@ SFT-era numbers on this card are backed by eval reports in `evals/`; v20 gate nu
 
 ## NeuralAI today — December 30, 2026
 
-Nae 1 Flash is one model in a growing lineup, all served by NeuralAI
+Nae Flash (Gen 1 · v20 Stable; formerly Nae 1 Flash) is one model in the flagship Nae family — Nae Vision (formerly Nae 2 Vision) and Nae Pro/Lite/Mini (formerly Nae 3 Pro/Lite/Mini) — all served by NeuralAI
 through one OpenAI-compatible API and the NeuralAI Workspace desktop app:
 
 | Model | What it is | Where it runs |
 | --- | --- | --- |
-| **Nae 1 Flash** | 100M-parameter model trained from scratch in-house by NeuralAI, created by DeAndrew Harris (this card; v20 serving since 2026-12-29) | Site chat, API, Workspace — open weights under Apache 2.0 |
-| **Nae 2 Vision** | 4.44B vision-language model, fine-tuned in-house from Qwen open weights; the patch1 build is the live build | API and locally in Workspace — Pro and Scale plans |
-| **Nae 3 Pro** | 4B dev-agent model for writing, explaining, and fixing code, fine-tuned in-house from Qwen open weights; internal eval **123/164** | API on GPU hosting — Pro and Scale plans |
-| **Nae 3 Lite** | The Nae 3 dev-agent model in a lighter cloud build, live December 14, 2026 on CPU hosting (OpenShip) at a measured 6.77 tokens/second — honest slower replies, not Pro speed; internal eval **77/164** | Cloud — included on the Free plan, 50 turns a day |
-| **Nae 3 Mini** | The smallest Nae 3 build (1.67 GB), for running on your own machine; internal eval **73/164** | Local only, in the Workspace model picker |
+| **Nae Flash** | 100M-parameter model trained from scratch in-house by NeuralAI, created by DeAndrew Harris (this card; v20 serving since 2026-12-29) | Site chat, API, Workspace — open weights under Apache 2.0 |
+| **Nae Vision** | 4.44B vision-language model, fine-tuned in-house from Qwen open weights; the patch1 build is the live build | API and locally in Workspace — Pro and Scale plans |
+| **Nae Pro** | 4B dev-agent model for writing, explaining, and fixing code, fine-tuned in-house from Qwen open weights; internal eval **123/164** | API on GPU hosting — Pro and Scale plans |
+| **Nae Lite** | The Nae Pro dev-agent model in a lighter cloud build, live December 14, 2026 on CPU hosting (OpenShip) at a measured 6.77 tokens/second — honest slower replies, not Pro speed; internal eval **77/164** | Cloud — included on the Free plan, 50 turns a day |
+| **Nae Mini** | The smallest Nae reasoning-tier build (1.67 GB), for running on your own machine; internal eval **73/164** | Local only, in the Workspace model picker |
 | **Nano Vision** | Small specialist model for vision tasks | Live in existing plans |
 | **Nano Search** | Small specialist model for search tasks | Live in existing plans |
-| **Nano Speech / Nano Chat** | Small specialist models in development | Coming soon — not live yet |
+| **Nano Speech** | Small specialist speech model — TinyASR Apache-2.0 pack integrated by NeuralAI | Live in existing plans |
+| **Nano Chat** | Small specialist chat model | Held — coming soon, not live yet |
 
-Nae 3 scores above are NeuralAI's internal 164-item eval, not a public
-benchmark. Nae 3 Pro HumanEval: **15/20 on the first-20 subset**
+Nae Pro/Lite/Mini scores above are NeuralAI's internal 164-item eval, not a public
+benchmark. Nae Pro HumanEval: **15/20 on the first-20 subset**
 (serving GGUF build) — a first-20 number, not a full-benchmark score.
 Full model comparison: https://www.neuralaicompany.net/compare/
 
 **NeuralAI Workspace 1.0.101** and **NeuralCode 0.4.41** are the current
-releases (existing installs update in-app). The picker carries Nae 3 Lite
-in Cloud and Local, plus Nae 3 Mini Local.
+releases (existing installs update in-app). The picker carries Nae Lite
+in Cloud and Local, plus Nae Mini Local.
 
 **Plans** (full catalogue: https://www.neuralaicompany.net/services/):
 
-| Plan | Price | Nae 1 Flash | Nae 2 Vision | Nae 3 |
+| Plan | Price | Nae Flash | Nae Vision | Nae Pro / Lite |
 | --- | --- | --- | --- | --- |
-| Free | $0 | 1,000,000 tokens/month | — | Nae 3 Lite, 50 turns/day |
-| Pro | $10/month | 25,000,000 tokens/month | 500 turns/month | 200 Nae 3 Pro turns/month |
-| Scale | $50/month | 200,000,000 tokens/month | 5,000 turns/month | 2,000 Nae 3 Pro turns/month |
-| Enterprise | $250/month | 1,000,000,000 tokens/month | 25,000 turns/month | 10,000 Nae 3 Pro turns/month |
+| Free | $0 | 1,000,000 tokens/month | — | Nae Lite, 50 turns/day |
+| Pro | $10/month | 25,000,000 tokens/month | 500 turns/month | 200 Nae Pro turns/month |
+| Scale | $50/month | 200,000,000 tokens/month | 5,000 turns/month | 2,000 Nae Pro turns/month |
+| Enterprise | $250/month | 1,000,000,000 tokens/month | 25,000 turns/month | 10,000 Nae Pro turns/month |
 
 Annual billing is pay 10 months, get 12, on every paid plan. Workspace is
 included with every account, including Free.
@@ -105,7 +108,7 @@ included with every account, including Free.
 **Links.** Company site: https://www.neuralaicompany.net · Compare:
 https://www.neuralaicompany.net/compare/ · Services and
 plans: https://www.neuralaicompany.net/services/ · Code:
-https://github.com/Subject-Emu-5259/NeuralAI · Nae 1 Flash weights:
+https://github.com/Subject-Emu-5259/NeuralAI · Nae Flash weights:
 https://huggingface.co/Subject-Emu-5259/NeuralAI-Nae1
 
 ---
@@ -123,8 +126,8 @@ https://huggingface.co/Subject-Emu-5259/NeuralAI-Nae1
 | **Fluency guardrail** | PPL **50.68** on the 50-doc guardrail set vs **50.49** for v17 on the same set — under the ≤52 bar. This is a different, smaller set than the 2000-doc set used below — the numbers are not comparable across sets |
 | **Plain chat + conversation** | v19's headline is the system-role gate: **6/6 PASS** (reports: `evals/eval_sftv19final_step4600_systemrole.json`). Regression **7/24** (bar ≥2/24, PASS; report: `evals/eval_sftv19final_step4600_regression24.json`). Live datetime **3/4** — time, date, and weekday pass; "tomorrow" is computed wrong by the raw model (report: `evals/eval_sftv19final_step4600_datetime.json`), covered in production by the deterministic date layer, which answers date questions from Python datetime without generation. The five-area line: secondthought **4/6** (corrections 1, holds 3), awareness **7/8**, guardrail **6/6**, memory12 **8/12** (1 stale win), livetools **3/6** (reports: `evals/eval_sftv19final_step4600_secondthought6.json`, `evals/eval_sftv19final_step4600_awareness8.json`, `evals/eval_sftv19final_step4600_guardrail6.json`, `evals/eval_sftv19final_step4600_memory12.json`, `evals/eval_sftv19final_step4600_livetools6.json`) |
 | **Weights in this repo** | `sft_v19_lora_step4600_bf16/` (safetensors bf16, config, tokenizer with chat template) — the same release also sits at the repo root, so the repository loads directly. 147 tensors, 100,111,872 parameters; `lm_head` is tied to the embedding, not stored twice |
-| **Serving** | Production 2026-12-07 to 2026-12-29, then replaced by Nae 1 Flash v20 (above) and kept as the rollback. Modal disabled. The inference service's public model id is `nae1-v20` (the brief `nae1-creator-v11` id/label, `nea1-v19`, `nae1-v19`, `nae1-v17`, `nea1-v17`, and `nea1-v13.2` stay accepted as aliases) |
-| **Lineup** | Nae1 is Nae 1 Flash — the first model in NeuralAI's lineup: Nae 1 Flash, Nae 2 Vision, Nae 3 Lite, Nae 3 Pro, and Nae 3 Mini (local) |
+| **Serving** | Production 2026-12-07 to 2026-12-29, then replaced by Nae Flash v20 (above) and kept as the rollback. Modal disabled. The inference service's public model id is `nae1-v20` (the brief `nae1-creator-v11` id/label, `nea1-v19`, `nae1-v19`, `nae1-v17`, `nea1-v17`, and `nea1-v13.2` stay accepted as aliases) |
+| **Lineup** | Nae Flash is the first model in NeuralAI's flagship Nae family: Nae Flash, Nae Vision, Nae Pro, Nae Lite, and Nae Mini (local), plus Nano Vision/Search/Speech specialists (Nano Chat held) |
 | **Chat template** | Ships in `sft_v19_lora_step4600_bf16/tokenizer_config.json`. Turns are `User: ...` / `NeuralAI: ...`; the generation prompt ends `NeuralAI:` with no trailing space (see the SFT section for why) |
 
 ---
@@ -352,7 +355,7 @@ The GGUF quickstart above loads the pretrained base (step-80000), which has no c
 ## Files
 
 - `model.safetensors` + `config.json` + `tokenizer.json` + `tokenizer_config.json` (repo root): the previous v19 assistant release, identical to `sft_v19_lora_step4600_bf16/` (kept at the root; the current v20 release is the subdirectory below)
-- `creator_news_v11_row_ac4.0_ap1.0_bf16/`: current assistant release (Nae 1 Flash v20, adapters merged; path retains the creator-news v11 experiment provenance) — safetensors bf16 + tokenizer with chat template + `method.json`
+- `creator_news_v11_row_ac4.0_ap1.0_bf16/`: current assistant release (Nae Flash v20, adapters merged; path retains the creator-news v11 experiment provenance) — safetensors bf16 + tokenizer with chat template + `method.json`
 - `sft_v19_lora_step4600_bf16/`: previous assistant release (SFT v19, LoRA merged), kept as the rollback — safetensors bf16 + tokenizer with chat template
 - `sft_v17_lora_step9250/`: previous assistant release (SFT v17, LoRA merged) — safetensors bf16 + tokenizer with chat template
 - `sft_v17_lora_step9250_bf16/`: bf16 serving copy of the v17 release

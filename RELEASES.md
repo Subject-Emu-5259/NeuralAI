@@ -17,7 +17,26 @@ How NeuralAI versions its public, user-facing surfaces — and what is live.
 - Release notes state what shipped, what the honest limits are, and
   nothing we cannot prove. No invented traction numbers.
 
-## Production baseline — December 13, 2026
+## Production baseline — December 30, 2026
+
+Live in production as of Dec 30, 2026:
+
+| Surface | Version |
+| --- | --- |
+| Nae 1 Flash | v20 (serving since 2026-12-29; identity/limits 16/16, Golden-80 72, call 77, grounded 67, held-out PPL 23.8769) |
+| Nae 2 Vision | patch1 (live build; Pro and Scale plans) |
+| Nae 3 Pro | live, internal eval 123/164 (Pro and Scale plans) |
+| Nae 3 Lite | live, internal eval 77/164 |
+| Nae 3 Mini | local only, internal eval 73/164 |
+| Nano Vision / Nano Search | live in existing plans |
+| Nano Speech / Nano Chat | coming soon — not live yet |
+| Workspace desktop | 1.0.101 |
+| NeuralCode | 0.4.41 |
+
+The December 13, 2026 baseline below is kept as history and no longer
+describes what is live.
+
+## Production baseline — December 13, 2026 (historical)
 
 Live in production as of Dec 13, 2026:
 
